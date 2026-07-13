@@ -7,5 +7,6 @@ int num2=2;
 int c = num1 + num2;
 
 System.out.println(c);
+
 }
 }
