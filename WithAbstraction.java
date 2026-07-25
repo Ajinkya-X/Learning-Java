@@ -2,7 +2,7 @@ abstract class vehicle {
     int NOofwheels;
 
     void displayTyre() {
-        System.out.println("Car has " + NOofwheels + " Wheels");
+        System.out.println("Vehical has " + NOofwheels + " Wheels");
     }
 
     abstract void start();
@@ -26,12 +26,12 @@ class bike extends vehicle {
 public class WithAbstraction {
     public static void main(String[] args) {
 
-        car c = new car();
+        vehicle c = new car();
         c.NOofwheels = 4;
         c.displayTyre();
         c.start();
 
-        bike b = new bike();
+        vehicle b = new bike();
         b.NOofwheels = 2;
         b.displayTyre();
         b.start();
