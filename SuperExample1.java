@@ -10,13 +10,13 @@ class Child extends Parent {
 
     void display() {
         System.out.println(name);
-        System.out.println(name);
-        System.out.println(super.name);
+        System.out.println(name1);
+        System.out.println(super.name);// Use of Super Keyword to Access Parent class varibale
     }
 
 }
 
-public class SuperExample {
+public class SuperExample1 {
     public static void main(String[] args) {
         Child obj = new Child();
         obj.display();
