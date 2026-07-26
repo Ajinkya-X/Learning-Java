@@ -22,7 +22,7 @@ class CreditCard implements Payment {
 
     @Override
     public void generateReceipt() {
-        System.out.println("Generating Credit Card Receipt... ");
+        System.out.println("Generated Credit Card Receipt. ");
     }
 }
 
@@ -41,7 +41,7 @@ class Upi implements Payment {
 
     @Override
     public void generateReceipt() {
-        System.out.println("Generating Upi Receipt... ");
+        System.out.println("Generated Upi Receipt. ");
     }
 }
 
@@ -60,7 +60,7 @@ class Netbanking implements Payment {
 
     @Override
     public void generateReceipt() {
-        System.out.println("Generating Netbanking Receipt... ");
+        System.out.println("Generated Netbanking Receipt. ");
     }
 }
 
