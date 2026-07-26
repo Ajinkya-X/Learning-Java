@@ -65,7 +65,7 @@ class Netbanking implements Payment {
 }
 
 class PaymentService {
-    private Payment payment;
+    private final Payment payment;
 
     public PaymentService(Payment payment) {
         this.payment = payment;
