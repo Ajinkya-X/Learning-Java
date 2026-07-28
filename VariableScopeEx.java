@@ -5,5 +5,6 @@ public class VariableScopeEx {
             String str = "Dictator Mbappe";
             System.out.println(str);
         } // Variable Scope
+
     }
 }
