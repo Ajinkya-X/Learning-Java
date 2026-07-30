@@ -66,7 +66,7 @@ public class DoublyLinkedListDemo {
             return;
         }
         if (temp.next != null) {
-            temp.next.prev = temp.prev;
+            temp.next.prev = temp.next;
         }
         temp.prev.next = temp.next;
     }
