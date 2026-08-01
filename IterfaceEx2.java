@@ -14,7 +14,7 @@ class Car implements VehicalStart, VehicalStop {
     public void start() {
         System.out.println("Car is started");
     }
-    
+
     @Override
     public void stop() {
         System.out.println("Car is stopped");
