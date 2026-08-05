@@ -6,18 +6,18 @@ class Counter {
     }
 }
 
-public class SyncronizationEx1 {
+public class WithoutSyncronizationEx1 {
     public static void main(String[] args) throws Exception {
         Counter counter = new Counter();
 
         Thread thread1 = new Thread(() -> {
-            for (int i = 0; i < 10; i++) {
+            for (int i = 0; i < 10000; i++) {
                 counter.increment();
             }
         });
 
         Thread thread2 = new Thread(() -> {
-            for (int i = 0; i < 10; i++) {
+            for (int i = 0; i < 10000; i++) {
                 counter.increment();
             }
         });
