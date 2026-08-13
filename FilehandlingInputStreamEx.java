@@ -11,7 +11,7 @@ public class FilehandlingInputStreamEx {
                 System.out.print((char) i);
             }
             fis.close();
-        } catch (Exception e) {
+        } catch (IOException e) {
             System.out.println("Exception Handled " + e.getMessage());
 
         }
