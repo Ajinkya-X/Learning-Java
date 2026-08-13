@@ -5,6 +5,7 @@ public class CreateFolder {
         try {
             File folder = new File("Samplee");
             if (folder.mkdir()) {
+                System.out.println("Folder Created Sucessfully : " + folder.getName());
                 System.out.println("Folder Created Sucessfully : " + folder.getAbsolutePath());
 
             } else {
